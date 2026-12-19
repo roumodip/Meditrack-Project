@@ -4,6 +4,11 @@ MediTrack is a command-line clinic for practicing Core Java. Register a fictiona
 
 **Use fictional data only.** Records are stored in plain text. This teaching application has no authentication, encryption, audit trail or clinical decision support.
 
+## Group Members
+1. Rajya Lakshmi Yemineni ([Rift-Rumbled-unicorn] (https://github.com/Rift-Rumbled-unicorn))
+2. Roumodip Das ([@roumodip](https://github.com/roumodip))
+3. Sai Nikhila Indirala([SainikhilaI](https://github.com/SainikhilaI))
+
 ## Selected bonus features
 
 | Option | Implementation | How to demonstrate it |
